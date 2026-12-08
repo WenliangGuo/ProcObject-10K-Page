@@ -56,9 +56,10 @@ the page says so. The Explorer's "Ours" row is the released checkpoint (linked f
 whose saved predictions average slightly differently from the paper's Table 2, so the page shows no
 aggregate computed from them.
 
-Links (all live as of 2026-10-01): the Code button → `github.com/WenliangGuo/ProcObject-10K`
-(release `4a7a6a9`), the Dataset button →
-`huggingface.co/datasets/BrightGuo/ProcObject-10K` (v2.0, same files as the GitHub `data/`).
+Links (all live as of 2026-12-07): the Code button → `github.com/WenliangGuo/ProcObject-10K`, the
+Dataset button → `huggingface.co/datasets/BrightGuo/ProcObject-10K` (v2.0, same files as the GitHub
+`data/`), the Demo button → `huggingface.co/spaces/hugging-apps/procobject-video-qa` (Gradio Space
+running the fine-tuned Qwen3-VL-4B).
 
 To publish: push this directory to `WenliangGuo/ProcObject-10K-Page`, enable GitHub Pages (branch root),
 then check the social card (`og:image`) with a card validator and open the page once on a real phone.
